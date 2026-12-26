@@ -46,12 +46,12 @@
   },
   "410010": {
     "OriginalText": "宿るグラン",
-    "Text": "깃든 그란",
+    "Text": "몸에 깃든 그란",
     "Enabled": true
   },
   "410011": {
     "OriginalText": "塊死の艦長",
-    "Text": "빈사 상태의 함장",
+    "Text": "위독한 함장",
     "Enabled": false
   },
   "410012": {
@@ -106,7 +106,7 @@
   },
   "410022": {
     "OriginalText": "グラン結晶について",
-    "Text": "그란 결정에 대하여",
+    "Text": "그란 결정이란?",
     "Enabled": true
   },
   "410023": {
@@ -121,7 +121,7 @@
   },
   "410025": {
     "OriginalText": "撤退戦",
-    "Text": "철수전",
+    "Text": "퇴각전",
     "Enabled": true
   },
   "410026": {
@@ -151,7 +151,7 @@
   },
   "410031": {
     "OriginalText": "クルー増加の検討",
-    "Text": "승무원 증원 검토",
+    "Text": "크루 증원 검토",
     "Enabled": true
   },
   "410032": {
@@ -201,12 +201,12 @@
   },
   "410041": {
     "OriginalText": "ルティナの弱音１",
-    "Text": "루티나의 약한 소리 1",
+    "Text": "자신감을 잃은 루티나 1",
     "Enabled": true
   },
   "410042": {
     "OriginalText": "ルティナの弱音２",
-    "Text": "루티나의 약한 소리 2",
+    "Text": "자신감을 잃은 루티나 2",
     "Enabled": true
   },
   "410043": {
@@ -276,7 +276,7 @@
   },
   "410056": {
     "OriginalText": "違反の責任",
-    "Text": "위반의 책임",
+    "Text": "명령 위반의 책임",
     "Enabled": true
   },
   "410057": {
@@ -306,7 +306,7 @@
   },
   "410062": {
     "OriginalText": "仲間を活かす戦い方",
-    "Text": "동료의 힘을 살리는 전투",
+    "Text": "동료의 강점을 살리는 전투법",
     "Enabled": true
   },
   "410063": {
@@ -381,7 +381,7 @@
   },
   "410077": {
     "OriginalText": "脱出の決意",
-    "Text": "탈출의 결의",
+    "Text": "탈출을 결심하다",
     "Enabled": true
   },
   "410078": {
@@ -396,12 +396,12 @@
   },
   "410080": {
     "OriginalText": "拠点を襲う巨砲",
-    "Text": "거점을 덮치는 거포",
+    "Text": "거점을 노리는 거포",
     "Enabled": true
   },
   "410081": {
     "OriginalText": "強襲迎撃",
-    "Text": "강습 요격",
+    "Text": "강습에 맞서다",
     "Enabled": true
   },
   "410082": {
@@ -431,7 +431,7 @@
   },
   "410087": {
     "OriginalText": "艦出発",
-    "Text": "함선 출발",
+    "Text": "함선 출항",
     "Enabled": true
   },
   "410088": {
@@ -506,7 +506,7 @@
   },
   "410102": {
     "OriginalText": "艦長席に立つ",
-    "Text": "함장 자리에 서다",
+    "Text": "함장석에 서다",
     "Enabled": true
   },
   "410103": {
@@ -706,7 +706,7 @@
   },
   "410142": {
     "OriginalText": "コアへ向かう決意",
-    "Text": "코어로 향하는 결의",
+    "Text": "코어를 향한 결의",
     "Enabled": true
   },
   "410143": {
@@ -741,7 +741,7 @@
   },
   "410149": {
     "OriginalText": "タイムアップ",
-    "Text": "시간 종료",
+    "Text": "시간 초과",
     "Enabled": true
   },
   "410150": {
@@ -776,7 +776,7 @@
   },
   "410156": {
     "OriginalText": "果たされる約束",
-    "Text": "이루어지는 약속",
+    "Text": "마침내 지킨 약속",
     "Enabled": true
   },
   "410157": {
@@ -1021,12 +1021,12 @@
   },
   "410205": {
     "OriginalText": "服の修復",
-    "Text": "옷 수복",
+    "Text": "옷 수선",
     "Enabled": true
   },
   "410206": {
     "OriginalText": "湯気の向こう側",
-    "Text": "수증기 너머",
+    "Text": "하얀 김 너머",
     "Enabled": true
   },
   "410207": {
@@ -1041,17 +1041,17 @@
   },
   "410209": {
     "OriginalText": "ルティナの日記⑩ 語り出し",
-    "Text": "루티나의 일기 10 도입",
+    "Text": "루티나의 일기 10 첫머리",
     "Enabled": true
   },
   "410210": {
     "OriginalText": "ルティナの日記⑩ 結び ノーマル",
-    "Text": "루티나의 일기 10 맺음말 일반",
+    "Text": "루티나의 일기 10 맺음말 (일반)",
     "Enabled": true
   },
   "410211": {
     "OriginalText": "ルティナの日記⑩ 結び フルコンプ",
-    "Text": "루티나의 일기 10 맺음말 전체 완료",
+    "Text": "루티나의 일기 10 맺음말 (전체 완료)",
     "Enabled": true
   },
   "410301": {
@@ -1131,12 +1131,12 @@
   },
   "410317": {
     "OriginalText": "The Battle for Survival Begins",
-    "Text": "생존을 위한 싸움의 시작",
+    "Text": "생존을 위한 싸움이 시작된다",
     "Enabled": true
   },
   "410318": {
     "OriginalText": "The Demon Above Us",
-    "Text": "우리 위의 악마",
+    "Text": "머리 위의 악마",
     "Enabled": true
   },
   "410319": {
@@ -1211,7 +1211,7 @@
   },
   "410502": {
     "OriginalText": "Another side to the story",
-    "Text": "이야기의 또 다른 이면",
+    "Text": "이야기의 또 다른 면",
     "Enabled": true
   },
   "410503": {
@@ -1226,17 +1226,17 @@
   },
   "410505": {
     "OriginalText": "SIDE:Garnet 無敵艦隊、発進 Act.01",
-    "Text": "가넷 편: 무적함대, 발진 제01막",
+    "Text": "가넷 편: 무적 함대, 발진 제01막",
     "Enabled": true
   },
   "410506": {
     "OriginalText": "SIDE:Garnet 無敵艦隊、発進 Act.02",
-    "Text": "가넷 편: 무적함대, 발진 제02막",
+    "Text": "가넷 편: 무적 함대, 발진 제02막",
     "Enabled": true
   },
   "410507": {
     "OriginalText": "SIDE:Garnet 無敵艦隊、発進 Act.03",
-    "Text": "가넷 편: 무적함대, 발진 제03막",
+    "Text": "가넷 편: 무적 함대, 발진 제03막",
     "Enabled": true
   },
   "410508": {
