@@ -416,47 +416,47 @@
   },
   "440084": {
     "OriginalText": "人型用 タイプＡ 大",
-    "Text": "인간형용 타입 A 대",
+    "Text": "인간형 타입 A 대",
     "Enabled": true
   },
   "440085": {
     "OriginalText": "人型用 タイプＡ 中",
-    "Text": "인간형용 타입 A 중",
+    "Text": "인간형 타입 A 중",
     "Enabled": true
   },
   "440086": {
     "OriginalText": "人型用 タイプＡ 小",
-    "Text": "인간형용 타입 A 소",
+    "Text": "인간형 타입 A 소",
     "Enabled": true
   },
   "440087": {
     "OriginalText": "人型用 タイプＢ 大",
-    "Text": "인간형용 타입 B 대",
+    "Text": "인간형 타입 B 대",
     "Enabled": true
   },
   "440088": {
     "OriginalText": "人型用 タイプＢ 中",
-    "Text": "인간형용 타입 B 중",
+    "Text": "인간형 타입 B 중",
     "Enabled": true
   },
   "440089": {
     "OriginalText": "人型用 タイプＢ 小",
-    "Text": "인간형용 타입 B 소",
+    "Text": "인간형 타입 B 소",
     "Enabled": true
   },
   "440090": {
     "OriginalText": "人型用 タイプＣ 大",
-    "Text": "인간형용 타입 C 대",
+    "Text": "인간형 타입 C 대",
     "Enabled": true
   },
   "440091": {
     "OriginalText": "人型用 タイプＣ 中",
-    "Text": "인간형용 타입 C 중",
+    "Text": "인간형 타입 C 중",
     "Enabled": true
   },
   "440092": {
     "OriginalText": "人型用 タイプＣ 小",
-    "Text": "인간형용 타입 C 소",
+    "Text": "인간형 타입 C 소",
     "Enabled": true
   },
   "440093": {
@@ -586,72 +586,72 @@
   },
   "440118": {
     "OriginalText": "人型用 タイプＡ",
-    "Text": "인간형용 타입 A",
+    "Text": "인간형 타입 A",
     "Enabled": true
   },
   "440119": {
     "OriginalText": "人型用 タイプＢ",
-    "Text": "인간형용 타입 B",
+    "Text": "인간형 타입 B",
     "Enabled": true
   },
   "440120": {
     "OriginalText": "人型用 タイプＣ",
-    "Text": "인간형용 타입 C",
+    "Text": "인간형 타입 C",
     "Enabled": true
   },
   "440121": {
     "OriginalText": "人型用 タイプＤ",
-    "Text": "인간형용 타입 D",
+    "Text": "인간형 타입 D",
     "Enabled": true
   },
   "440122": {
     "OriginalText": "人型用 タイプＥ",
-    "Text": "인간형용 타입 E",
+    "Text": "인간형 타입 E",
     "Enabled": true
   },
   "440123": {
     "OriginalText": "人型用 タイプＦ",
-    "Text": "인간형용 타입 F",
+    "Text": "인간형 타입 F",
     "Enabled": true
   },
   "440124": {
     "OriginalText": "人型用 タイプＧ",
-    "Text": "인간형용 타입 G",
+    "Text": "인간형 타입 G",
     "Enabled": true
   },
   "440125": {
     "OriginalText": "人型用 タイプＨ",
-    "Text": "인간형용 타입 H",
+    "Text": "인간형 타입 H",
     "Enabled": true
   },
   "440126": {
     "OriginalText": "人型用 タイプＩ",
-    "Text": "인간형용 타입 I",
+    "Text": "인간형 타입 I",
     "Enabled": true
   },
   "440127": {
     "OriginalText": "人型用 タイプＪ",
-    "Text": "인간형용 타입 J",
+    "Text": "인간형 타입 J",
     "Enabled": true
   },
   "440128": {
     "OriginalText": "人型用 タイプＫ",
-    "Text": "인간형용 타입 K",
+    "Text": "인간형 타입 K",
     "Enabled": true
   },
   "440129": {
     "OriginalText": "人型用 タイプＬ",
-    "Text": "인간형용 타입 L",
+    "Text": "인간형 타입 L",
     "Enabled": true
   },
   "440130": {
     "OriginalText": "人型用 タイプＭ",
-    "Text": "인간형용 타입 M",
+    "Text": "인간형 타입 M",
     "Enabled": true
   },
   "440131": {
     "OriginalText": "人型用 タイプＮ",
-    "Text": "인간형용 타입 N",
+    "Text": "인간형 타입 N",
     "Enabled": true
   },
   "440132": {
@@ -686,7 +686,7 @@
   },
   "440138": {
     "OriginalText": "ディール・ヘッド破",
-    "Text": "디일 헤드 (파손)",
+    "Text": "딜 헤드 (파손)",
     "Enabled": true
   },
   "440139": {
@@ -716,7 +716,7 @@
   },
   "440144": {
     "OriginalText": "フリーゲン・ヘッド破",
-    "Text": "플리겐 헤드 (파손)",
+    "Text": "프리겐 헤드 (파손)",
     "Enabled": true
   },
   "440145": {
@@ -741,7 +741,7 @@
   },
   "440149": {
     "OriginalText": "ヘルマ・ヘッド破",
-    "Text": "헬마 헤드 (파손)",
+    "Text": "헤르마 헤드 (파손)",
     "Enabled": true
   },
   "440150": {
@@ -941,7 +941,7 @@
   },
   "440189": {
     "OriginalText": "ヘリＰヘルメットＮＶ",
-    "Text": "헬리 Ｐ 헬멧ＮＶ",
+    "Text": "헬리 P 헬멧 NV",
     "Enabled": true
   },
   "440190": {
@@ -1016,7 +1016,7 @@
   },
   "440204": {
     "OriginalText": "ゆる三つ編み 前",
-    "Text": "느슨한 땋은 머리(앞)",
+    "Text": "느슨하게 땋은 머리(앞)",
     "Enabled": true
   },
   "440205": {
@@ -1071,7 +1071,7 @@
   },
   "440215": {
     "OriginalText": "ニュアンスストレート",
-    "Text": "뉴앙스 스트레이트",
+    "Text": "뉘앙스 스트레이트",
     "Enabled": true
   },
   "440216": {
@@ -1111,12 +1111,12 @@
   },
   "440223": {
     "OriginalText": "ショートモヒカンスタイル",
-    "Text": "쇼트 모히칸 스타일",
+    "Text": "숏 모히칸 스타일",
     "Enabled": true
   },
   "440224": {
     "OriginalText": "カジュアルパーティスタイル",
-    "Text": "캐쥬얼 파티 스타일",
+    "Text": "캐주얼 파티 스타일",
     "Enabled": true
   },
   "440225": {
@@ -1381,22 +1381,22 @@
   },
   "440292": {
     "OriginalText": "ベレー帽 月",
-    "Text": "베레모 (월)",
+    "Text": "베레모 월",
     "Enabled": true
   },
   "440293": {
     "OriginalText": "ベレー帽 夜",
-    "Text": "베레모 (밤)",
+    "Text": "베레모 야",
     "Enabled": true
   },
   "440294": {
     "OriginalText": "ベレー帽 葉",
-    "Text": "베레모 (잎)",
+    "Text": "베레모 엽",
     "Enabled": true
   },
   "440295": {
     "OriginalText": "ベレー帽 陽",
-    "Text": "베레모 (햇빛)",
+    "Text": "베레모 양",
     "Enabled": true
   },
   "440296": {
@@ -1481,22 +1481,22 @@
   },
   "440312": {
     "OriginalText": "背高帽 桜",
-    "Text": "높은 모자 (벚꽃)",
+    "Text": "키다리 모자 앵",
     "Enabled": true
   },
   "440313": {
     "OriginalText": "背高帽 海",
-    "Text": "높은 모자 (바다)",
+    "Text": "키다리 모자 해",
     "Enabled": true
   },
   "440314": {
     "OriginalText": "背高帽 葉",
-    "Text": "높은 모자 (잎)",
+    "Text": "키다리 모자 엽",
     "Enabled": true
   },
   "440315": {
     "OriginalText": "背高帽 陽",
-    "Text": "높은 모자 (햇빛)",
+    "Text": "키다리 모자 양",
     "Enabled": true
   },
   "440316": {
@@ -1551,7 +1551,7 @@
   },
   "440326": {
     "OriginalText": "ナースキャップＡ",
-    "Text": "간호사 모자 A",
+    "Text": "너스 캡 A",
     "Enabled": true
   },
   "440327": {
@@ -1696,12 +1696,12 @@
   },
   "440355": {
     "OriginalText": "アークス土官帽Ａ",
-    "Text": "아크스 사관모 A",
+    "Text": "아크스 사관 모자 A",
     "Enabled": false
   },
   "440356": {
     "OriginalText": "アークス土官帽Ｂ",
-    "Text": "아크스 사관모 B",
+    "Text": "아크스 사관 모자 B",
     "Enabled": false
   },
   "440357": {
@@ -1771,7 +1771,7 @@
   },
   "440370": {
     "OriginalText": "イヤータイプＢ",
-    "Text": "이어 타입 B",
+    "Text": "귀 타입 B",
     "Enabled": true
   },
   "440371": {
@@ -1791,17 +1791,17 @@
   },
   "440374": {
     "OriginalText": "ふわふわ毛 小",
-    "Text": "푹신한 털 (소)",
+    "Text": "폭신폭신한 털 소",
     "Enabled": true
   },
   "440375": {
     "OriginalText": "ふわふわ毛 中",
-    "Text": "푹신한 털 (중)",
+    "Text": "폭신폭신한 털 중",
     "Enabled": true
   },
   "440376": {
     "OriginalText": "ふわふわ毛 大",
-    "Text": "푹신한 털 (대)",
+    "Text": "폭신폭신한 털 대",
     "Enabled": true
   },
   "440377": {
@@ -1926,7 +1926,7 @@
   },
   "440401": {
     "OriginalText": "ラウンドサングラス 頭の上",
-    "Text": "라운드 선글라스(머리 위)",
+    "Text": "머리 위 라운드 선글라스",
     "Enabled": true
   },
   "440402": {
@@ -2286,7 +2286,7 @@
   },
   "440473": {
     "OriginalText": "リュクスエール",
-    "Text": "류크스 에일",
+    "Text": "뤽스 에일",
     "Enabled": true
   },
   "440474": {
@@ -2456,7 +2456,7 @@
   },
   "440507": {
     "OriginalText": "アフォルバックパック",
-    "Text": "아폴 백팩",
+    "Text": "아포르 백팩",
     "Enabled": true
   },
   "440508": {
