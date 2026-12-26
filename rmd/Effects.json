@@ -106,12 +106,12 @@
   },
   "160024": {
     "OriginalText": "シフタ発生回数加算",
-    "Text": "시프타 발생 횟수 가산",
+    "Text": "시프타 발동 횟수 증가",
     "Enabled": true
   },
   "160025": {
     "OriginalText": "デバンド発生回数加算",
-    "Text": "데반드 발생 횟수 가산",
+    "Text": "데반드 발동 횟수 증가",
     "Enabled": true
   },
   "160026": {
@@ -141,7 +141,7 @@
   },
   "160031": {
     "OriginalText": "レアドロップ",
-    "Text": "레어 드롭",
+    "Text": "레어 드랍",
     "Enabled": true
   },
   "160032": {
@@ -166,7 +166,7 @@
   },
   "160036": {
     "OriginalText": "確率でリアクション無効",
-    "Text": "확률로 피격 리액션 무효",
+    "Text": "일정 확률로 피격 반응 무효",
     "Enabled": true
   },
   "160037": {
@@ -196,32 +196,32 @@
   },
   "160042": {
     "OriginalText": "炎属性ダウン発生率",
-    "Text": "화염 속성 다운 발생률",
+    "Text": "화염 속성 저하 발생률",
     "Enabled": true
   },
   "160043": {
     "OriginalText": "氷属性ダウン発生率",
-    "Text": "빙결 속성 다운 발생률",
+    "Text": "빙결 속성 저하 발생률",
     "Enabled": true
   },
   "160044": {
     "OriginalText": "雷属性ダウン発生率",
-    "Text": "뇌속성 다운 발생률",
+    "Text": "뇌속성 저하 발생률",
     "Enabled": true
   },
   "160045": {
     "OriginalText": "風属性ダウン発生率",
-    "Text": "풍속성 다운 발생률",
+    "Text": "풍속성 저하 발생률",
     "Enabled": true
   },
   "160046": {
     "OriginalText": "光属性ダウン発生率",
-    "Text": "광속성 다운 발생률",
+    "Text": "광속성 저하 발생률",
     "Enabled": true
   },
   "160047": {
     "OriginalText": "闇属性ダウン発生率",
-    "Text": "암속성 다운 발생률",
+    "Text": "암속성 저하 발생률",
     "Enabled": true
   },
   "160048": {
@@ -246,7 +246,7 @@
   },
   "160052": {
     "OriginalText": "全属性耐性ダウン発生率",
-    "Text": "모든 속성 내성 다운 발생률",
+    "Text": "모든 속성 내성 저하 발생률",
     "Enabled": true
   },
   "160053": {
@@ -376,7 +376,7 @@
   },
   "160118": {
     "OriginalText": "オートメイト発動確率",
-    "Text": "오토메이트 발동확률",
+    "Text": "오토메이트 발동 확률",
     "Enabled": true
   },
   "160119": {
@@ -451,7 +451,7 @@
   },
   "160144": {
     "OriginalText": "入手グラン量",
-    "Text": "획득 그란량",
+    "Text": "그란 획득량",
     "Enabled": true
   },
   "160145": {
@@ -471,7 +471,7 @@
   },
   "160148": {
     "OriginalText": "エステ選択項目UP",
-    "Text": "에스테 선택 항목 UP",
+    "Text": "에스테 선택 항목 증가",
     "Enabled": true
   },
   "160149": {
@@ -496,7 +496,7 @@
   },
   "160153": {
     "OriginalText": "BURST：経験値UP",
-    "Text": "BURST: 경험치 UP",
+    "Text": "BURST: 경험치 증가",
     "Enabled": true
   },
   "160154": {
@@ -511,7 +511,7 @@
   },
   "160156": {
     "OriginalText": "BURST：レアドロップ",
-    "Text": "BURST: 레어 드롭",
+    "Text": "BURST: 레어 드랍",
     "Enabled": true
   },
   "160157": {
@@ -621,7 +621,7 @@
   },
   "160184": {
     "OriginalText": "ＧＰアップ",
-    "Text": "GP 상승",
+    "Text": "GP 업",
     "Enabled": true
   },
   "160185": {
@@ -726,27 +726,27 @@
   },
   "160206": {
     "OriginalText": "習得LV1～6の素材滅",
-    "Text": "습득 LV1~6 소재 감소",
+    "Text": "습득 LV1~6 필요 소재 감소",
     "Enabled": true
   },
   "160207": {
     "OriginalText": "習得LV7～12の素材滅",
-    "Text": "습득 LV7~12 소재 감소",
+    "Text": "습득 LV7~12 필요 소재 감소",
     "Enabled": true
   },
   "160208": {
     "OriginalText": "習得LV13～19の素材滅",
-    "Text": "습득 LV13~19 소재 감소",
+    "Text": "습득 LV13~19 필요 소재 감소",
     "Enabled": true
   },
   "160209": {
     "OriginalText": "習得LV20～25の素材滅",
-    "Text": "습득 LV20~25 소재 감소",
+    "Text": "습득 LV20~25 필요 소재 감소",
     "Enabled": true
   },
   "160210": {
     "OriginalText": "習得LV26～30の素材滅",
-    "Text": "습득 LV26~30 소재 감소",
+    "Text": "습득 LV26~30 필요 소재 감소",
     "Enabled": true
   },
   "160211": {
@@ -776,17 +776,17 @@
   },
   "160216": {
     "OriginalText": "料理★1の素材滅",
-    "Text": "요리 ★1 소재 감소",
+    "Text": "요리 ★1 필요 소재 감소",
     "Enabled": true
   },
   "160217": {
     "OriginalText": "料理★2の素材滅",
-    "Text": "요리 ★2 소재 감소",
+    "Text": "요리 ★2 필요 소재 감소",
     "Enabled": true
   },
   "160218": {
     "OriginalText": "料理★3の素材滅",
-    "Text": "요리 ★3 소재 감소",
+    "Text": "요리 ★3 필요 소재 감소",
     "Enabled": true
   },
   "160219": {
@@ -826,32 +826,32 @@
   },
   "160226": {
     "OriginalText": "武器★5の素材滅",
-    "Text": "무기 ★5 소재 감소",
+    "Text": "무기 ★5 필요 소재 감소",
     "Enabled": false
   },
   "160227": {
     "OriginalText": "武器★6の素材滅",
-    "Text": "무기 ★6 소재 감소",
+    "Text": "무기 ★6 필요 소재 감소",
     "Enabled": false
   },
   "160228": {
     "OriginalText": "武器★7の素材滅",
-    "Text": "무기 ★7 소재 감소",
+    "Text": "무기 ★7 필요 소재 감소",
     "Enabled": false
   },
   "160229": {
     "OriginalText": "武器★8の素材滅",
-    "Text": "무기 ★8 소재 감소",
+    "Text": "무기 ★8 필요 소재 감소",
     "Enabled": false
   },
   "160230": {
     "OriginalText": "武器★9の素材滅",
-    "Text": "무기 ★9 소재 감소",
+    "Text": "무기 ★9 필요 소재 감소",
     "Enabled": true
   },
   "160231": {
     "OriginalText": "武器★10の素材滅",
-    "Text": "무기 ★10 소재 감소",
+    "Text": "무기 ★10 필요 소재 감소",
     "Enabled": true
   },
   "160232": {
@@ -876,32 +876,32 @@
   },
   "160236": {
     "OriginalText": "防具★5の素材滅",
-    "Text": "방어구 ★5 소재 감소",
+    "Text": "방어구 ★5 필요 소재 감소",
     "Enabled": false
   },
   "160237": {
     "OriginalText": "防具★6の素材滅",
-    "Text": "방어구 ★6 소재 감소",
+    "Text": "방어구 ★6 필요 소재 감소",
     "Enabled": false
   },
   "160238": {
     "OriginalText": "防具★7の素材滅",
-    "Text": "방어구 ★7 소재 감소",
+    "Text": "방어구 ★7 필요 소재 감소",
     "Enabled": false
   },
   "160239": {
     "OriginalText": "防具★8の素材滅",
-    "Text": "방어구 ★8 소재 감소",
+    "Text": "방어구 ★8 필요 소재 감소",
     "Enabled": false
   },
   "160240": {
     "OriginalText": "防具★9の素材滅",
-    "Text": "방어구 ★9 소재 감소",
+    "Text": "방어구 ★9 필요 소재 감소",
     "Enabled": false
   },
   "160241": {
     "OriginalText": "防具★10の素材滅",
-    "Text": "방어구 ★10 소재 감소",
+    "Text": "방어구 ★10 필요 소재 감소",
     "Enabled": false
   },
   "160242": {
@@ -926,27 +926,27 @@
   },
   "160246": {
     "OriginalText": "道具★1の素材滅",
-    "Text": "도구 ★1 소재 감소",
+    "Text": "도구 ★1 필요 소재 감소",
     "Enabled": false
   },
   "160247": {
     "OriginalText": "道具★2の素材滅",
-    "Text": "도구 ★2 소재 감소",
+    "Text": "도구 ★2 필요 소재 감소",
     "Enabled": true
   },
   "160248": {
     "OriginalText": "道具★3の素材滅",
-    "Text": "도구 ★3 소재 감소",
+    "Text": "도구 ★3 필요 소재 감소",
     "Enabled": true
   },
   "160249": {
     "OriginalText": "道具★4の素材滅",
-    "Text": "도구 ★4 소재 감소",
+    "Text": "도구 ★4 필요 소재 감소",
     "Enabled": true
   },
   "160250": {
     "OriginalText": "道具★5の素材滅",
-    "Text": "도구 ★5 소재 감소",
+    "Text": "도구 ★5 필요 소재 감소",
     "Enabled": true
   },
   "160251": {
@@ -971,32 +971,32 @@
   },
   "160255": {
     "OriginalText": "衣伝★5の素材滅",
-    "Text": "의상 ★5 소재 감소",
+    "Text": "의상 ★5 필요 소재 감소",
     "Enabled": true
   },
   "160256": {
     "OriginalText": "衣伝★6の素材滅",
-    "Text": "의상 ★6 소재 감소",
+    "Text": "의상 ★6 필요 소재 감소",
     "Enabled": true
   },
   "160257": {
     "OriginalText": "衣伝★7の素材滅",
-    "Text": "의상 ★7 소재 감소",
+    "Text": "의상 ★7 필요 소재 감소",
     "Enabled": true
   },
   "160258": {
     "OriginalText": "衣伝★8の素材滅",
-    "Text": "의상 ★8 소재 감소",
+    "Text": "의상 ★8 필요 소재 감소",
     "Enabled": true
   },
   "160259": {
     "OriginalText": "衣伝★9の素材滅",
-    "Text": "의상 ★9 소재 감소",
+    "Text": "의상 ★9 필요 소재 감소",
     "Enabled": true
   },
   "160260": {
     "OriginalText": "衣伝★10の素材滅",
-    "Text": "의상 ★10 소재 감소",
+    "Text": "의상 ★10 필요 소재 감소",
     "Enabled": true
   },
   "160261": {
@@ -1011,57 +1011,57 @@
   },
   "160263": {
     "OriginalText": "精錬所エナジー滅",
-    "Text": "제련소 에너지 감소",
+    "Text": "제련소 에너지 소모 감소",
     "Enabled": true
   },
   "160264": {
     "OriginalText": "武器★11の素材滅",
-    "Text": "무기 ★11 소재 감소",
+    "Text": "무기 ★11 필요 소재 감소",
     "Enabled": true
   },
   "160265": {
     "OriginalText": "武器★12の素材滅",
-    "Text": "무기 ★12 소재 감소",
+    "Text": "무기 ★12 필요 소재 감소",
     "Enabled": true
   },
   "160266": {
     "OriginalText": "武器★13の素材滅",
-    "Text": "무기 ★13 소재 감소",
+    "Text": "무기 ★13 필요 소재 감소",
     "Enabled": true
   },
   "160267": {
     "OriginalText": "武器★14の素材滅",
-    "Text": "무기 ★14 소재 감소",
+    "Text": "무기 ★14 필요 소재 감소",
     "Enabled": true
   },
   "160268": {
     "OriginalText": "武器★15の素材滅",
-    "Text": "무기 ★15 소재 감소",
+    "Text": "무기 ★15 필요 소재 감소",
     "Enabled": false
   },
   "160269": {
     "OriginalText": "防具★11の素材滅",
-    "Text": "방어구 ★11 소재 감소",
+    "Text": "방어구 ★11 필요 소재 감소",
     "Enabled": true
   },
   "160270": {
     "OriginalText": "防具★12の素材滅",
-    "Text": "방어구 ★12 소재 감소",
+    "Text": "방어구 ★12 필요 소재 감소",
     "Enabled": true
   },
   "160271": {
     "OriginalText": "防具★13の素材滅",
-    "Text": "방어구 ★13 소재 감소",
+    "Text": "방어구 ★13 필요 소재 감소",
     "Enabled": true
   },
   "160272": {
     "OriginalText": "防具★14の素材滅",
-    "Text": "방어구 ★14 소재 감소",
+    "Text": "방어구 ★14 필요 소재 감소",
     "Enabled": true
   },
   "160273": {
     "OriginalText": "防具★15の素材滅",
-    "Text": "방어구 ★15 소재 감소",
+    "Text": "방어구 ★15 필요 소재 감소",
     "Enabled": true
   },
   "160274": {
@@ -1076,7 +1076,7 @@
   },
   "160276": {
     "OriginalText": "エクステンド素材滅",
-    "Text": "익스텐드 소재 감소",
+    "Text": "익스텐드 필요 소재 감소",
     "Enabled": true
   },
   "160277": {
@@ -1136,7 +1136,7 @@
   },
   "160510": {
     "OriginalText": "確率でダメージ無効",
-    "Text": "확률로 데미지 무효",
+    "Text": "일정 확률로 데미지 무효",
     "Enabled": true
   },
   "160511": {
@@ -1221,7 +1221,7 @@
   },
   "160533": {
     "OriginalText": "確率でダメージアップ",
-    "Text": "확률로 데미지 상승",
+    "Text": "일정 확률로 데미지 상승",
     "Enabled": true
   },
   "160534": {
@@ -1291,47 +1291,47 @@
   },
   "160554": {
     "OriginalText": "追加：炎属性ダウン",
-    "Text": "추가: 화염 속성 다운",
+    "Text": "추가: 화염 속성 저하",
     "Enabled": true
   },
   "160555": {
     "OriginalText": "追加：氷属性ダウン",
-    "Text": "추가: 빙결 속성 다운",
+    "Text": "추가: 빙결 속성 저하",
     "Enabled": true
   },
   "160556": {
     "OriginalText": "追加：雷属性ダウン",
-    "Text": "추가: 뇌속성 다운",
+    "Text": "추가: 뇌속성 저하",
     "Enabled": true
   },
   "160557": {
     "OriginalText": "追加：風属性ダウン",
-    "Text": "추가: 풍속성 다운",
+    "Text": "추가: 풍속성 저하",
     "Enabled": true
   },
   "160558": {
     "OriginalText": "追加：光属性ダウン",
-    "Text": "추가: 광속성 다운",
+    "Text": "추가: 광속성 저하",
     "Enabled": true
   },
   "160559": {
     "OriginalText": "追加：闇属性ダウン",
-    "Text": "추가: 암속성 다운",
+    "Text": "추가: 암속성 저하",
     "Enabled": true
   },
   "160560": {
     "OriginalText": "追加：全属性ダウン",
-    "Text": "추가: 모든 속성 다운",
+    "Text": "추가: 모든 속성 저하",
     "Enabled": true
   },
   "160561": {
     "OriginalText": "攻撃速度",
-    "Text": "공격속도",
+    "Text": "공격 속도",
     "Enabled": true
   },
   "160562": {
     "OriginalText": "状態異常耐性アップ",
-    "Text": "상태 이상 내성 증가",
+    "Text": "상태이상 내성 증가",
     "Enabled": true
   },
   "160563": {
