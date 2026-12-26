@@ -36,7 +36,7 @@
   },
   "430008": {
     "OriginalText": "表示/非表示",
-    "Text": "표시/비표시",
+    "Text": "표시/숨기기",
     "Enabled": true
   },
   "430009": {
@@ -76,7 +76,7 @@
   },
   "430016": {
     "OriginalText": "リスト表示",
-    "Text": "리스트 표시",
+    "Text": "목록 표시",
     "Enabled": true
   },
   "430017": {
@@ -151,12 +151,12 @@
   },
   "430031": {
     "OriginalText": "配置済みリスト",
-    "Text": "배치된 리스트",
+    "Text": "배치 목록",
     "Enabled": true
   },
   "430032": {
     "OriginalText": "所有リスト",
-    "Text": "보유 리스트",
+    "Text": "보유 목록",
     "Enabled": true
   },
   "430033": {
